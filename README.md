@@ -1,19 +1,21 @@
-# Export-ImportLevels
-This is where she makes a mod.
+# Export-Import Levels
 
 <img src="logo.png" width="150" alt="the mod's logo" />
 
-*Update logo.png to change your mod's icon (please)*
+Export and import levels as `.gmd` files directly from Geometry Dash.
 
-## Getting started
-We recommend heading over to [the getting started section on our docs](https://docs.geode-sdk.org/getting-started/) for useful info on what to do next.
+## Features
+- Export any level to a `.gmd` file
+- Import `.gmd` files into your level list
+- Works offline
 
-## Build instructions
-For more info, see [our docs](https://docs.geode-sdk.org/getting-started/create-mod#build)
-```sh
-# Assuming you have the Geode CLI set up already
-geode build
-```
+## Installation
+1. Install Geode
+2. Download the `.geode` file
+3. Drag it into GD
+
+## Author
+@k4024963-lang
 
 # Resources
 * [Geode SDK Documentation](https://docs.geode-sdk.org/)
